@@ -1,5 +1,5 @@
 {
-  "name": "layercake-starter",
+  "name": "layercake-aunty-starter",
   "version": "1.0.0-pre",
   "description": "A project generated from aunty's svelte project template.",
   "license": "MIT",
@@ -8,17 +8,16 @@
     "Joshua Byrd <phocks@gmail.com>"
   ],
   "aunty": {
-		"type": "svelte",
-		"build": {
-			"entry": [
-				"index"
-
-			],
-			"includedDependencies": [
-				"layercake"
-			]
-		}
-	},
+    "type": "svelte",
+    "build": {
+      "entry": [
+        "index"
+      ],
+      "includedDependencies": [
+        "layercake"
+      ]
+    }
+  },
   "scripts": {
     "start": "aunty serve",
     "dev": "aunty serve",
